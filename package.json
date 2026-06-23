@@ -1,7 +1,23 @@
 {
+  "name": "codevector-products-backend",
+  "version": "1.0.0",
+  "description": "CodeVector internship backend task with cursor pagination and PostgreSQL",
+  "main": "server.js",
   "scripts": {
     "dev": "nodemon server.js",
     "start": "node server.js",
     "seed": "node seed.js"
+  },
+  "keywords": [],
+  "author": "Vicky Kumar Yadav",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "pg": "^8.16.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
   }
 }
